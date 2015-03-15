@@ -23,7 +23,7 @@ A guide to understand how to configure and use `400plus`:
     * [German translation](UserGuideGerman.md).
 
 For those interested to know what has changed in each version:
-  * [Chronological list of changes](ChangeLog.md)
+  * [Chronological list of changes](ChangeLog)
 
 ## For Developers ##
 
