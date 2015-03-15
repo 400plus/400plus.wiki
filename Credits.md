@@ -1,6 +1,3 @@
-# Credits #
-
-
 We (the devs and the users) are grateful to these people:
 
 
