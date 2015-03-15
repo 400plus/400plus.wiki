@@ -7,7 +7,7 @@ _It is designed specifically for the Canon 400D/XTi and will not work with other
 ## For Users ##
 
 Some warning advice that everybody should read before doing anything else:
-  * [A Word of Warning](AWordOfWarning.md).
+  * [A Word of Warning](A word of warning).
 
 See who is responsible for this great software:
   * [We wish to say thanks to these guys](Credits.md).
