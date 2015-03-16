@@ -13,7 +13,7 @@ See who is responsible for this great software:
   * [We wish to say thanks to these guys](Credits).
 
 Instructions on how to prepare your camera and install `400plus` in your CF cards:
-  * [Firmware Hack Installation](FirmwareHackInstallation.md)
+  * [Firmware Hack Installation](Firmware Hack Installation)
     * [Italian translation](InstallazioneHackFirmware.md)
 
 A guide to understand how to configure and use `400plus`:
