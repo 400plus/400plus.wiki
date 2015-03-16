@@ -29,7 +29,7 @@ For those interested to know what has changed in each version:
 
 Some resources for people interested in development:
   * [General info for developers](Developers info)
-  * [Translators' Guide](TranslatorsGuide.md)
+  * [Translators' Guide](Translators' Guide)
 
 ## All Pages ##
 
