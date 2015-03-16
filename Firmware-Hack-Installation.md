@@ -64,9 +64,11 @@ To update from a previous version of `400plus`, just overwrite the `autoexec.bin
 ## Removing 400plus ##
   * Permanently remove 400plus
 
-> > The first step of the installation procedure cannot be undone (at least for now), and the camera will always try to execute `400plus` _if it is in the CF card_; thus, formating all your cards will remove `400plus` for all practical purposes.
+> The first step of the installation procedure cannot be undone (at least for now), and the camera will always try to execute `400plus` _if it is in the CF card_; thus, formating all your cards will remove `400plus` for all practical purposes.
+
   * Temporarily disable 400plus
-> > Power Off the camera, then press and hold the **TRASH** button. While holding the button, power on the camera, it should boot without 400plus.
+
+> Power Off the camera, then press and hold the **TRASH** button. While holding the button, power on the camera, it should boot without 400plus.
 
 ## What's next ##
 
