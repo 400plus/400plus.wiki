@@ -17,10 +17,7 @@ Instructions on how to prepare your camera and install `400plus` in your CF card
     * [Italian translation](InstallazioneHackFirmware.md)
 
 A guide to understand how to configure and use `400plus`:
-  * [User's Guide](User guide).
-    * [Italian translation](UserGuideItalian.md).
-    * [Spanish translation](UserGuideSpanish.md).
-    * [German translation](UserGuideGerman.md).
+  * [User's Guide](User guide) ([Italian]() - [Spanish]() - [German]())
 
 For those interested to know what has changed in each version:
   * [Chronological list of changes](ChangeLog)
