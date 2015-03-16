@@ -28,7 +28,7 @@ For those interested to know what has changed in each version:
 ## For Developers ##
 
 Some resources for people interested in development:
-  * [General info for developers](devinfo.md)
+  * [General info for developers](Developers info)
   * [Translators' Guide](TranslatorsGuide.md)
 
 ## All Pages ##
