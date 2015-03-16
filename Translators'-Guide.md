@@ -14,7 +14,7 @@ After you translate the file, save it as "languages.ini", and put it on the came
 
 Test what you have done.
 
-If you are satisfied, open a new [issue](http://code.google.com/p/400plus/issues/entry?template=Feature%20request) and put into the summary line something like: 'My Language translations'.
+If you are satisfied, open a new [issue](https://github.com/400plus/400plus/issues/new) and put into the summary line something like: 'My Language translations'.
 _Do not forget to attach the file_.
 
 That's all, Enjoy.
