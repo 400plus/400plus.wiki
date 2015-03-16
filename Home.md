@@ -30,8 +30,3 @@ For those interested to know what has changed in each version:
 Some resources for people interested in development:
   * [General info for developers](Developers info)
   * [Translators' Guide](Translators' Guide)
-
-## All Pages ##
-
-A complete list of all pages available in this wiki:
-  * [All pages](http://code.google.com/p/400plus/w/list).
