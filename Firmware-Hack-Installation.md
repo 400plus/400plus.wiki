@@ -30,27 +30,36 @@ The following steps prepare a card to contain `400plus`  and be recognized by th
     * **Direct method** for Linux, Mac, and Windows with [cygwin](http://www.cygwin.com/) or [dd](http://www.chrysocome.net/dd):
       * Find the device corresponding to your CF card (produces a list of devices, to see where your CF card is; easy way to find it is to match the size):
         * Linux:
+
 ```
   sudo fdisk -l
 ```
+
         * Mac (first unmount the card from Disk Utility)
+
 ```
   diskutil list
 ```
+
       * FAT12 / FAT16 (CF cards up to 2GB) (replace sdX1 with the name of the device corresponding to the first partition of your CF device):
+
 ```
   dev=/dev/sdX1
   echo EOS_DEVELOP | dd of="$dev" bs=1 seek=43 count=11
   echo BOOTDISK | dd of="$dev" bs=1 seek=64 count=8
 ```
+
       * FAT32 (CF cards 4GB or larger) (replace sdX1 with the name of the device corresponding to the first partition of your CF device):
+
 ```
   dev=/dev/sdX1
   echo EOS_DEVELOP | dd of="$dev" bs=1 seek=71 count=11
   echo BOOTDISK | dd of="$dev" bs=1 seek=92 count=8
 ```
+
       * exFAT
-> > > > This is not going to work directly, because the sector checksums needs to be calculated and written back after writing the strings. Use the above methods.
+
+> This is not going to work directly, because the sector checksums needs to be calculated and written back after writing the strings. Use the above methods.
   1. Download the [latest official release](https://googledrive.com/host/0B66DLxueQUdxVnlqXzA5TU9wclU), extract it, and copy to CF.
   1. Put the languages.ini on the CF too, if you want support for additional languages.
   1. Insert the CF into camera... and you are done!
