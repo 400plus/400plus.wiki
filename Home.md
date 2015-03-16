@@ -14,7 +14,6 @@ See who is responsible for this great software:
 
 Instructions on how to prepare your camera and install `400plus` in your CF cards:
   * [Firmware Hack Installation](Firmware Hack Installation)
-    * [Italian translation](InstallazioneHackFirmware.md)
 
 A guide to understand how to configure and use `400plus`:
   * [User's Guide](User guide) ([Italian]() - [Spanish]() - [German]())
