@@ -129,13 +129,13 @@ mkdir -p $CHROOTDIR/usr/portage/
 
 if [ ! -f $CHROOTDIR/root/.bashrc ]; then
 	cp $CHROOTDIR/etc/skel/.bashrc $CHROOTDIR/root/.bashrc
-	echo "source /etc/profile" &gt;&gt; $CHROOTDIR/root/.bashrc
-	echo "env-update" &gt;&gt; $CHROOTDIR/root/.bashrc
-	echo 'export PS1="[chroot] $PS1"' &gt;&gt; $CHROOTDIR/root/.bashrc
-	echo 'export PATH=$PATH:/arm-elf-toolchain/bin/' &gt;&gt; $CHROOTDIR/root/.bashrc
+	echo "source /etc/profile" >> $CHROOTDIR/root/.bashrc
+	echo "env-update" >> $CHROOTDIR/root/.bashrc
+	echo 'export PS1="[chroot] $PS1"' >> $CHROOTDIR/root/.bashrc
+	echo 'export PATH=$PATH:/arm-elf-toolchain/bin/' >> $CHROOTDIR/root/.bashrc
 fi
 
-for (( x=0; x &lt; ${#bind_dirs[@]}; x++ )); do
+for (( x=0; x < ${#bind_dirs[@]}; x++ )); do
 	dir="${bind_dirs[$x]}"
 	mount -o bind "$dir" "$CHROOTDIR/$dir"
 done
@@ -146,7 +146,7 @@ fi
 
 $l32 chroot $CHROOTDIR /bin/bash
 
-for (( x=$((${#bind_dirs[@]} - 1)) ; x &gt;= 0; x-- )); do
+for (( x=$((${#bind_dirs[@]} - 1)) ; x >= 0; x-- )); do
 	dir="${bind_dirs[$x]}"
 	umount "$CHROOTDIR/$dir"
 done
