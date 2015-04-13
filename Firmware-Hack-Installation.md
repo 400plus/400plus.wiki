@@ -93,5 +93,5 @@ Power Off the camera, then press and hold the **TRASH** button. While holding th
 Now you can read the [User Guide](https://github.com/400plus/400plus/wiki/User-guide).
 
 # Sources #
-  * [raingrove](http://chdk.setepontos.com/index.php/topic,3290.msg38630.html#msg38630)
-  * [whim's post](http://chdk.setepontos.com/index.php/topic,4214.msg39827.html#msg39827)
+  * [raingrove at CHDK's forum](http://chdk.setepontos.com/index.php/topic,3290.msg38630.html#msg38630)
+  * [whim at CHDK's forum](http://chdk.setepontos.com/index.php/topic,4214.msg39827.html#msg39827)
