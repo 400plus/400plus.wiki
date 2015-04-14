@@ -8,11 +8,7 @@ _It is designed specifically for the Canon 400D/XTi and will not work with other
 
 ## User Guide ##
 
-This wiki page document will serve as the user guide for `400plus`. It is assumed in this document that the user has installed `400plus` prior to reading this guide and that it is working properly. For information about installing `400plus`, please see [FirmwareHackInstallation](FirmwareHackInstallation.md).
-
-
----
-
+This wiki page document will serve as the user guide for `400plus`. It is assumed in this document that the user has installed `400plus` prior to reading this guide and that it is working properly. For information about installing `400plus`, please see the [Firmware Hack Installation](https://github.com/400plus/400plus/wiki/Firmware-Hack-Installation) page.
 
 # The Menu #
 
@@ -22,7 +18,7 @@ To access `400plus`' menu, press the `DP` (`DIRECT PRINT`) button from within th
 
 ## Navigating The Menu ##
 
-`400plus` features a multi-page menu, where each page is dedicated to a certain task. To navigate the pages, use the front wheel (notice the '`<<`' and '`>>`' indicators at the header of the menu). There is also a method to quickly access any page: press and hold the `AV` button down, then a list of all available pages will appear; now use the front dial to select a page, and release the `AV` button to jump into it. Moreover, if the "Navigate to main" option is active (see [the settings page](#Settings_Page.md)), you can also press and immediately release the `AV` button to stay in the main page; once there, just use `UP` (`ISO`) and `DOWN` (`WB`) to select a page, and `SET` to enter it.
+`400plus` features a multi-page menu, where each page is dedicated to a certain task. To navigate the pages, use the front wheel (notice the '`<<`' and '`>>`' indicators at the header of the menu). There is also a method to quickly access any page: press and hold the `AV` button down, then a list of all available pages will appear; now use the front dial to select a page, and release the `AV` button to jump into it. Moreover, if the "Navigate to main" option is active (see [the settings page](#settings-page)), you can also press and immediately release the `AV` button to stay in the main page; once there, just use `UP` (`ISO`) and `DOWN` (`WB`) to select a page, and `SET` to enter it.
 
 To navigate within a page, use the `UP` and `DOWN` buttons, (or `ZOOM IN` and `ZOOM OUT`, to move faster); then use the `LEFT` (`METERING`) and `RIGHT` (`AF`) buttons to change the value of the selected item (hold these buttons down to change the value faster). Items with an exclamation mark '`!`' at the left perform an action: activate it with the `SET` button. And Items with a right sign '`>`' are sub-menus: enter them with the `RIGHT` button, and return back to the main page with the `AV` button. Notice that some items can both perform an action and have a sub-menu.
 
@@ -34,18 +30,18 @@ This page contains extensions to the camera's shooting parameters, and also prov
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
-|Av comp|[Extended Exposure Compensation](#Extended_Exposure_Compensation.md)|
-|AEB|[Extended Exposure Compensation](#Extended_Exposure_Compensation.md)|
-|Color Temp. (K)|[Custom White Balance](#Custom_White_Balance.md)|
-|Named Color Temps.|[Named Color Temperatures](#Named_Color_Temperatures.md)|
-|AutoISO|[AutoISO](#AutoISO.md)|
-|ISO|[Extended ISOs](#Extended_ISOs.md)|
-|Safety Shift|[Safety Shift](#Safety_Shift.md)|
-|Mirror Lockup|[Other Shortcuts](#Other_Shortcuts.md)|
-|IR remote enable|[IR Settings](#IR_Settings.md)|
-|Flash > Disable flash|[Flash Configuration](#Flash_Configuration.md)|
-|Flash > AF Flash|[Other Shortcuts](#Other_Shortcuts.md)|
-|Flash > Flash 2curt|[Other Shortcuts](#Other_Shortcuts.md)|
+|Av comp|[Extended Exposure Compensation](#extended-exposure-compensation)|
+|AEB|[Extended Exposure Compensation](#extended-exposure-compensation)|
+|Color Temp. (K)|[Custom White Balance](#custom-white-balance)|
+|Named Color Temps.|[Named Color Temperatures](#named-color-temperatures)|
+|AutoISO|[AutoISO](#autoiso)|
+|ISO|[Extended ISOs](#extended-isos)|
+|Safety Shift|[Safety Shift](#safety-shift)|
+|Mirror Lockup|[Other Shortcuts](#other-shortcuts)|
+|IR remote enable|[IR Settings](#ir-settings)|
+|Flash > Disable flash|[Flash Configuration](#flash-configuration)|
+|Flash > AF Flash|[Other Shortcuts](#other-shortcuts)|
+|Flash > Flash 2curt|[Other Shortcuts](#other-shortcuts)|
 
 ### Scripts Page ###
 
@@ -53,16 +49,16 @@ Scripts are little programs that control your camera, and automate certain tasks
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
-|Extended AEB|[The Extended AEB Script](#Extended_AEB.md)|
-|Flash AEB|[The Flash AEB Script](#Flash_AEB.md)|
-|Aperture AEB|[The Aperture AEB Script](#Aperture_AEB.md)|
-|ISO AEB|[The ISO AEB Script](#ISO_AEB.md)|
-|Intervalometer|[The Intervalometer](#Intervalometer.md)|
-|Bulb ramping|[Bulb Ramping](#Bulb_Ramping.md)|
-|Handwaving|[The Hand Waving Script](#Hand_Waving.md)|
-|Self-Timer|[The Self-Timer](#Self_Timer.md)|
-|Long exposures|[The Long Exposure Script](#Long_Exposure.md)|
-|DOF Calculator|[The DOF Calculator](#DOF_Calculator.md)|
+|Extended AEB|[The Extended AEB Script](#extended-aeb)|
+|Flash AEB|[The Flash AEB Script](#flash-aeb)|
+|Aperture AEB|[The Aperture AEB Script](#aperture-aeb)|
+|ISO AEB|[The ISO AEB Script](#iso-aeb)|
+|Intervalometer|[The Intervalometer](#intervalometer)|
+|Bulb ramping|[Bulb Ramping](#bulb-ramping)|
+|Handwaving|[The Hand Waving Script](#hand-waving)|
+|Self-Timer|[The Self-Timer](#self-timer)|
+|Long exposures|[The Long Exposure Script](#long-exposure)|
+|DOF Calculator|[The DOF Calculator](#dof-calculator)|
 
 ### Info Page ###
 
@@ -78,41 +74,37 @@ This page contains some useful information about your camera and `400plus`.
 
 ### Settings Page ###
 
-Some advanced settings about your camera and `400plus`; please, see [Configuration](#Configuration.md) for more information.
+Some advanced settings about your camera and `400plus`; please, see [Configuration](#configuration) for more information.
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
-|Language|[Internationalization](#Internationalization.md)|
-|Digital ISO step|[Configuring Extended ISOs](#Configuring_Extended_ISOs.md)|
-|Persist AEB|[Persisting AEB](#Persisting_AEB.md)|
-|Restore config.|[Restore Configuration](#Restore_Configuration.md)|
-|Config. Scripts|[Configuring Scripts](#Configuring_Scripts.md)|
-|Config. Buttons|[Configuring Buttons](#Configuring_Scripts.md)|
-|Config. Custom modes|[Configuring Custom Modes](#Configuring_Custom_Modes.md)|
-|Config. Quick exposure|[Configuring Quick Exposure](#Configuring_Quick_Exposure.md)|
-|Config. Menus|[Configuring Menus](#Configuring_Menus.md)|
-|Config. Pages|[Configuring Pages](#Configuring_Pages.md)|
-|Developers menu|[Developers Page](#Developers_Page.md)|
+|Language|[Internationalization](#internationalization)|
+|Digital ISO step|[Configuring Extended ISOs](#configuring-extended-isos)|
+|Persist AEB|[Persisting AEB](#persisting-aeb)|
+|Restore config.|[Restore Configuration](#restore-configuration)|
+|Config. Scripts|[Configuring Scripts](#configuring-scripts)|
+|Config. Buttons|[Configuring Buttons](#configuring-scripts)|
+|Config. Custom modes|[Configuring Custom Modes](#configuring-custom-modes)|
+|Config. Quick exposure|[Configuring Quick Exposure](#configuring-quick-exposure)|
+|Config. Menus|[Configuring Menus](#configuring-menus)|
+|Config. Pages|[Configuring Pages](#configuring-pages)|
+|Developers menu|[Developers Page](#developers-page)|
 
 ### Custom Modes Page ###
 
-Custom modes are complete configurations of your camera, quickly accessible from the main dial; see [Custom Modes](#Custom_Modes.md) below for more information.
+Custom modes are complete configurations of your camera, quickly accessible from the main dial; see [Custom Modes](#custom-modes) below for more information.
 
 ### Developers Page ###
 
 _This Page Is Intentionally Left Blank._
 
-_**Note**_: The developers page is disabled by default, and must be enabled in the [settings page](#Settings_Page.md) prior to accessing it; moreover, the developers' page lays outside the normal page navigation: press the `TRASH` button while in the menu to enter the developers' page.
+_**Note**_: The developers page is disabled by default, and must be enabled in the [settings page](#settings-page) prior to accessing it; moreover, the developers' page lays outside the normal page navigation: press the `TRASH` button while in the menu to enter the developers' page.
 
 _**Warning**_: The options contained in this page should be used with great care; there is probably little to see here, unless you are developing your own version of this hack.
 
 ## Personalizing The Menu ##
 
 While in any page within the menu, you have the ability to change the order of the items to your own personal preference. To do this, just press the `PLAY` button to 'grab' an item (a small '`>`' will be displayed at the left of the item). Now use the `UP` and `DOWN` buttons to position the item where you would like it to reside (you will see the item actually move to the new position). Finish the process by pressing the `PLAY` button again, to save your changes.
-
-
----
-
 
 # Enhancements And Extensions #
 
@@ -124,7 +116,7 @@ Safety shift is a nice feature from our camera, used to avoid under/over-exposur
 
 In `Tv` mode, the camera will lower the shutter speed set by the user, when the scene require an aperture larger than the lens can provide; and it will raise the shutter speed set by the user, when the scene requires an aperture smaller than the lens can provide. In `Av` mode, safety shift will override the aperture set by the user, when the scene requires a shutter speed out of the range provided by the camera.
 
-Safety shift is controlled with the "Safety Shift" switch in the [parameters page](#Parameters_Page.md) at [the menu](#The_Menu.md).
+Safety shift is controlled with the "Safety Shift" switch in the [parameters page](#parameters-page) at [the menu](#the-menu).
 
 ## Spot Metering Mode ##
 
@@ -134,7 +126,7 @@ To enable the spot metering mode, enter the metering mode selection dialog (pres
 
 ## Custom White Balance ##
 
-The custom white balance option uses the color temperature configured in the "Color Temp. (K)" item from the [parameters page](#Parameters_Page.md) at [the menu](#The_Menu.md) (notice also that changing that value in the menu also sets the white balance to custom, automatically).
+The custom white balance option uses the color temperature configured in the "Color Temp. (K)" item from the [parameters page](#parameters-page) at [the menu](#the-menu) (notice also that changing that value in the menu also sets the white balance to custom, automatically).
 
 To enable the custom white balance, enter the white balance selection dialog (press the `WB` button from the main dialog) and then press `DP`; enter that dialog again, and select any other white balance, to disable the custom white balance.
 
@@ -152,7 +144,7 @@ To use the additional AF-Pattern selections during shooting, press the `ZOOM IN`
 
 ## Extended Exposure Compensation ##
 
-On the [parameters page](#Parameters_Page.md) at [the menu](#The_Menu.md), `400plus` allows to override the default ±2EV limit up to ±6EV on the following parameters:
+On the [parameters page](#parameters-page) at [the menu](#the-menu), `400plus` allows to override the default ±2EV limit up to ±6EV on the following parameters:
 
 |_**Item**_|_**Parameter**_|
 |:---------|:--------------|
@@ -162,17 +154,17 @@ On the [parameters page](#Parameters_Page.md) at [the menu](#The_Menu.md), `400p
 
 ## Flash Configuration ##
 
-Flash can be completely disabled, and it will not fire even if has been raised, using the "Flash" > "Disable flash" option in the [parameters page](#Parameters_Page.md) at [the menu](#The_Menu.md).
+Flash can be completely disabled, and it will not fire even if has been raised, using the "Flash" > "Disable flash" option in the [parameters page](#parameters-page) at [the menu](#the-menu).
 
 ## Extended ISOs ##
 
 Extended (or intermediate) ISOs allow for finer-grained (1/8 EV) control of the ISO parameter for the creative modes.
 
-Extended ISOs are available at the "ISO" item in the [parameters page](#Parameters_Page.md) at [the menu](#The_Menu.md); you can also use extended ISOs with the `TRASH` or `JUMP` buttons, if configured (see [configuring buttons](#Configuring_Buttons.md)).
+Extended ISOs are available at the "ISO" item in the [parameters page](#parameters-page) at [the menu](#the-menu); you can also use extended ISOs with the `TRASH` or `JUMP` buttons, if configured (see [configuring buttons](#configuring-buttons)).
 
 ### Configuring Extended ISOs ###
 
-The "Digital ISO step" entry in the [settings page](#Settings_Page.md) at [the menu](#The_Menu.md) controls the size of the step ("1/8 EV", "1/4 EV", or "1/2 EV") used by `400plus` for extended ISOs.
+The "Digital ISO step" entry in the [settings page](#settings-page) at [the menu](#the-menu) controls the size of the step ("1/8 EV", "1/4 EV", or "1/2 EV") used by `400plus` for extended ISOs.
 
 ### Some notes about extended ISOs ###
 
@@ -186,7 +178,7 @@ The "Digital ISO step" entry in the [settings page](#Settings_Page.md) at [the m
 
 `400plus` has support for AutoISO in creative modes, using our own algorithms. It works by reading the measurements that the camera makes, when you half-press the shutter button, and changing the ISO value accordingly. The behavior of AutoISO is different for each creative mode, but the idea is roughly the same: use the lowest possible ISO to maintain a suitable speed or aperture.
 
-To enable AutoISO, enter the ISO selection dialog (press the `ISO` button from the main dialog) and then press `DP`; enter that dialog again, and select any other ISO value, to disable AutoISO. Alternatively, AutoISO can be configured in the "AutoISO" sub-menu in the [parameters page](#Parameters_Page.md) at [the menu](#The_Menu.md):
+To enable AutoISO, enter the ISO selection dialog (press the `ISO` button from the main dialog) and then press `DP`; enter that dialog again, and select any other ISO value, to disable AutoISO. Alternatively, AutoISO can be configured in the "AutoISO" sub-menu in the [parameters page](#parameters-page) at [the menu](#the-menu):
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
@@ -271,7 +263,7 @@ Once Quick Exposure has set an exposure time and an aperture, you are free to ch
 
 ### Configuring Quick Exposure ###
 
-There are some configuration options at the "Config. Quick Exposure" item in the [settings page](#Settings_Page.md) at [the menu](#The_Menu.md):
+There are some configuration options at the "Config. Quick Exposure" item in the [settings page](#settings-page) at [the menu](#the-menu):
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
@@ -302,7 +294,7 @@ While in one of the scene modes, use the `AV` button to toggle between the follo
 
 ## IR Settings ##
 
-There are also some settings related to an infrared remote controller in the [parameters page](#Parameters_Page.md) at [the menu](#The_Menu.md):
+There are also some settings related to an infrared remote controller in the [parameters page](#parameters-page) at [the menu](#the-menu):
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
@@ -312,7 +304,7 @@ _**Note:**_ Due to a technical limitation, the camera cannot lock the mirror up 
 
 ## Other Shortcuts ##
 
-For your convenience, the [parameters page](#Parameters_Page.md) at [the menu](#The_Menu.md) also provides several shortcuts to some commonly-used, but hard to reach, custom functions:
+For your convenience, the [parameters page](#parameters-page) at [the menu](#the-menu) also provides several shortcuts to some commonly-used, but hard to reach, custom functions:
 
 |_**Item**_|_**C.Fn**_|
 |:---------|:---------|
@@ -320,7 +312,7 @@ For your convenience, the [parameters page](#Parameters_Page.md) at [the menu](#
 |AF Flash|05|
 |Flash 2curt|09|
 
-While the camera is displaying the main dialog, `400plus` can assign special actions to the (otherwise unused) `JUMP` and `TRASH` buttons; please, see [the button configuration](#Configuring_Buttons.md) section for more information.
+While the camera is displaying the main dialog, `400plus` can assign special actions to the (otherwise unused) `JUMP` and `TRASH` buttons; please, see [the button configuration](#configuring-buttons) section for more information.
 
 ## Standard Initialization ##
 
@@ -328,7 +320,7 @@ To temporarily switch `400plus` completely off (for example, if you believe `400
 
 # The scripts #
 
-To launch a script, just select it in the [scripts page](#Scripts_Page.md) at [the menu](#The_Menu.md) and press `SET` (unfortunately, scripts _still_ cannot be launched using the shutter-release button). When a script starts or stops, a _beep_ will be heard; and while a script is running, the `DP` button will flash (approx. twice per second, by default). To stop a running script, press the `DP` button again; sometimes the camera may not stop immediately, so hold the `DP` button until you hear a _beep_ that signals the effective end of the script.
+To launch a script, just select it in the [scripts page](#scripts-page) at [the menu](#the-menu) and press `SET` (unfortunately, scripts _still_ cannot be launched using the shutter-release button). When a script starts or stops, a _beep_ will be heard; and while a script is running, the `DP` button will flash (approx. twice per second, by default). To stop a running script, press the `DP` button again; sometimes the camera may not stop immediately, so hold the `DP` button until you hear a _beep_ that signals the effective end of the script.
 
 You can also pause a running script, by means of simply pressing the DISP button: this will put the camera into a low-power mode, and effectively stop all ongoing activity; press DISP again, to bring back the camera into life, and the script will continue normally. All scripts will check the card capacity before each shot; if the estimated number of shots available is lower than a fixed value (3), the scripts will stop executing.
 
@@ -340,7 +332,7 @@ This script performs the same task as the _standard_ AEB option from the camera,
   * The camera will take all the shots in a sequence, automatically.
   * User can specify the _direction_ of the sequence.
 
-To configure and launch the Extended AEB script, use the "Ext. AEB" sub-menu in the [scripts page](#Scripts_Page.md) at [the menu](#The_Menu.md):
+To configure and launch the Extended AEB script, use the "Ext. AEB" sub-menu in the [scripts page](#scripts-page) at [the menu](#the-menu):
 
 |_**Parameter**_|_**Description**_|
 |:--------------|:----------------|
@@ -373,11 +365,11 @@ Notice also that exposure times as long as 32 minutes can be used in this mode.
 
 ## Flash AEB ##
 
-Similar to the [Extended AEB](#Extended_AEB.md) script, but only the flash exposure compensation will change.
+Similar to the [Extended AEB](#extended-aeb) script, but only the flash exposure compensation will change.
 
 ## Aperture AEB ##
 
-Similar to the [Extended AEB](#Extended_AEB.md) script too, and also called [depth-of-field bracketing](http://en.wikipedia.org/wiki/Bracketing#Depth-of-field_bracketing); in this case, the script changes both the aperture and shutter speed at the same time, but in different directions to maintain a constant exposure.
+Similar to the [Extended AEB](#extended-aeb) script too, and also called [depth-of-field bracketing](http://en.wikipedia.org/wiki/Bracketing#Depth-of-field_bracketing); in this case, the script changes both the aperture and shutter speed at the same time, but in different directions to maintain a constant exposure.
 
 ## ISO AEB ##
 
@@ -385,13 +377,13 @@ Camera will make a photograph for each ISO active. You probably want to set the 
 
 ## Intervalometer ##
 
-This script will fire the camera as many times as configured (or endlessly), with a configurable delay between shots; use this script to create _stop-motion_ movies, for example. To configure and launch the Intervalometer, use the "Interval" sub-menu in the [scripts page](#Scripts_Page.md) at [the menu](#The_Menu.md):
+This script will fire the camera as many times as configured (or endlessly), with a configurable delay between shots; use this script to create _stop-motion_ movies, for example. To configure and launch the Intervalometer, use the "Interval" sub-menu in the [scripts page](#scripts-page) at [the menu](#the-menu):
 
 |_**Parameter**_|_**Description**_|
 |:--------------|:----------------|
 |Delay|Select whether this script should start shooting immediately or wait for 2 seconds.|
 |Interval|The interval time (in hours:minutes:seconds) between each shot (or group of shots); values range from 0:00:01 to 5:00:00.|
-|Action|See [Script Chaining](#Script_Chaining.md).|
+|Action|See [Script Chaining](#script-chaining).|
 |Shots|The total number of frames (shots) the script will take; values range from 1 to 9000, and also include a "No Limit" value to shoot endlessly.|
 |Video format (fps)|Intended playback frame-rate, if preparing a time-lapse.|
 |Recording time|Estimated time that the camera will need to record the entire time-lapse (informative only).|
@@ -450,12 +442,12 @@ _**Note**:_ It is quite easy to configure the script with an impossible set of p
 
 This script will fire the camera when the display-off sensor (at the rear of the camera) is triggered. Use this script to fire the camera without the need of a remote to help reduce camera shake. If the "Repeat" option is active, this script will not end after being triggered, but will repeat itself again so you can take more shots. By default, this script will wait until something (like your hand or finger) blocks the sensor and is then removed to fire the camera. However, if the "Instant" option is enabled, the script will fire the camera as soon as the sensor becomes blocked.
 
-To configure and launch the Hand Waving Script, use the "Handwave" sub-menu in the [scripts page](#Scripts_Page.md) at [the menu](#The_Menu.md):
+To configure and launch the Hand Waving Script, use the "Handwave" sub-menu in the [scripts page](#scripts-page) at [the menu](#the-menu):
 
 |_**Parameter**_|_**Description**_|
 |:--------------|:----------------|
 |Delay|Select whether this script should take the shot immediately or wait for 2 seconds.|
-|Action|See [Script Chaining](#Script_Chaining.md).|
+|Action|See [Script Chaining](#script-chaining).|
 |Repeat|If active (set to "Yes"), the script will restart itself after is has completed. This allows you to wave your hand repeatedly to continue using the script.|
 |Instant|If selected (set to "Yes"), the script will take a shot as soon as a hand is detected; otherwise, the script will wait until the hand is removed.|
 
@@ -466,7 +458,7 @@ This script simply adds a configurable pause before firing the camera.
 |_**Parameter**_|_**Description**_|
 |:--------------|:----------------|
 |Delay|Time (in hours:minutes:seconds) that the script should wait before shooting; values range from 0:00:00 to 5:00:00.|
-|Action|See [Script Chaining](#Script_Chaining.md).|
+|Action|See [Script Chaining](#script-chaining).|
 
 ## Long Exposure ##
 
@@ -501,29 +493,25 @@ When the "Max. DOF (m)" entry displays "INF!", the hyperfocal distance has been 
 
 ## Script Chaining ##
 
-Some scripts ([Intervalometer](#Intervalometer.md), [Hand Waving](#Hand_Waving.md), and [Self-Timer](#Self_Timer.md)) have an "Action" parameter, that allows the user to select another script (from ["Extended AEB"](#Extended_AEB.md), ["Flash AEB"](#Flash_AEB.md), ["Aperture AEB"](#Aperture_AEB.md), ["ISO AEB"](#ISO_AEB.md), and ["Long exposure"](#Long_Exposure.md)) that will be used when the _parent_ scripts decides to _shoot_.
+Some scripts ([Intervalometer](#intervalometer), [Hand Waving](#hand-waving), and [Self-Timer](#self-timer)) have an "Action" parameter, that allows the user to select another script (from ["Extended AEB"](#extended-aeb), ["Flash AEB"](#flash-aeb), ["Aperture AEB"](#aperture-aeb), ["ISO AEB"](#iso-aeb), and ["Long exposure"](#long-exposure)) that will be used when the _parent_ scripts decides to _shoot_.
 
-This allows for the easy chaining of scripts: for example, the [Intervalometer](#Intervalometer.md) can be used to fire a sequence of 3 shots, using the [Extended EAEB](#Extended_AEB.md) script, every 5 minutes.
+This allows for the easy chaining of scripts: for example, the [Intervalometer](#intervalometer) can be used to fire a sequence of 3 shots, using the [Extended EAEB](#extended_aeb) script, every 5 minutes.
 
 ## Self-Timer and Mirror Lock-Up ##
 
-Most scripts have a "2s delay" option; when this option is active, the script will wait 2 seconds before taking the first shot; if two scripts have been chained (see [script chaining](Script_Chaining.md)) only the _parent_ script will wait. Notice that this pause is performed by `400plus`, it is not related to the "self-timer" feature from your camera (there will be no visual or audible signaling). On the other hand, you also have the option to set the "drive mode" from your camera to "self-timer"; that option will affect each shot taken by any script, and your camera's self-timer will be used.
+Most scripts have a "2s delay" option; when this option is active, the script will wait 2 seconds before taking the first shot; if two scripts have been chained (see [script chaining](script-chaining)) only the _parent_ script will wait. Notice that this pause is performed by `400plus`, it is not related to the "self-timer" feature from your camera (there will be no visual or audible signaling). On the other hand, you also have the option to set the "drive mode" from your camera to "self-timer"; that option will affect each shot taken by any script, and your camera's self-timer will be used.
 
 _**Note**_: Due to technical reasons, when the self-timer is active `400plus` will also activate the MLU option for the duration of any script; if the self-timer is disabled, the MLU option will be disabled too.
 
 ## Configuring Scripts ##
 
-There are some configuration options at the "Config. Scripts" item in the [settings page](#Settings_Page.md) at [the menu](#The_Menu.md):
+There are some configuration options at the "Config. Scripts" item in the [settings page](#settings-page) at [the menu](#the-menu):
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
 |Disable power-off|When active (set to "Yes"), the Auto power-off option of the camera is disabled; useful when using long delays in the intervalometer.|
 |LCD display|Configure the brightness of the LCD display while a script is running; saves battery, and reduces glare during night shots.|
 |Indicator|Configure the blinking frequency of the blue LED while a script is running.|
-
-
----
-
 
 # The Custom Modes #
 
@@ -539,25 +527,25 @@ For this reason, it is advised to wait for a second after moving the main dial t
 
 ## Creating Custom Modes ##
 
-To create a custom mode, first set your camera into one of the _creative modes_ (`P`, `Tv`, `Av`, `M`, or `A-DEP`) and configure it to your liking; now enter the [custom modes page](#Custom_Modes_Page.md) in [the menu](#The_Menu.md), select one of the custom modes, and just press `SET` (or enter the sub-menu, and then select "Save" there). Repeat as many times as needed, and save up to 16 custom modes.
+To create a custom mode, first set your camera into one of the _creative modes_ (`P`, `Tv`, `Av`, `M`, or `A-DEP`) and configure it to your liking; now enter the [custom modes page](#custom-modes-page) in [the menu](#the-menu), select one of the custom modes, and just press `SET` (or enter the sub-menu, and then select "Save" there). Repeat as many times as needed, and save up to 16 custom modes.
 
 ## Using Custom Modes ##
 
-To create a new custom mode, set your camera to one of the _scene modes_ ("AUTO", "Portrait", "Landscape", "Macro", "Sports", "Night", or "No flash") that you want to use as a _custom mode_; now enter the [custom modes page](#Custom_Modes_Page.md) in [the menu](#The_Menu.md), select one of the previously saved custom modes, and just press `SET` (or enter the sub-menu, and then select "Assign" there). Your _scene mode_ is now acting as a _custom mode_. Notice that you can assign any _custom mode_ to any _scene mode_, so up to 7 custom modes (from the 16 available) can be assigned at the same time.
+To create a new custom mode, set your camera to one of the _scene modes_ ("AUTO", "Portrait", "Landscape", "Macro", "Sports", "Night", or "No flash") that you want to use as a _custom mode_; now enter the [custom modes page](#custom-modes-page) in [the menu](#the-menu), select one of the previously saved custom modes, and just press `SET` (or enter the sub-menu, and then select "Assign" there). Your _scene mode_ is now acting as a _custom mode_. Notice that you can assign any _custom mode_ to any _scene mode_, so up to 7 custom modes (from the 16 available) can be assigned at the same time.
 
 ## Changing Custom Modes ##
 
-Once a mode has been assigned, you can easily update it: just set the camera to the _scene mode_ where that _custom mode_ is assigned, then change any parameter in your camera; now enter the [custom modes page](#Custom_Modes_Page.md) in [the menu](#The_Menu.md), select the current active _custom mode_ (it will be marked with an asterisk '`*`'), and just press `SET` (or enter the sub-menu, and then select "Update").
+Once a mode has been assigned, you can easily update it: just set the camera to the _scene mode_ where that _custom mode_ is assigned, then change any parameter in your camera; now enter the [custom modes page](#custom-modes-page) in [the menu](#the-menu), select the current active _custom mode_ (it will be marked with an asterisk '`*`'), and just press `SET` (or enter the sub-menu, and then select "Update").
 
 ## Reverting Scene Modes ##
 
-To revert a _scene mode_ back to its original behavior, set the camera to that _scene mode_ (the assigned _custom mode_ will automatically be recalled), enter the [custom modes page](#Custom_Modes_Page.md) in [the menu](#The_Menu.md), select the current active _custom mode_ (it will be marked with an asterisk '`*`'), and select "Unassign" in the corresponding sub-menu).
+To revert a _scene mode_ back to its original behavior, set the camera to that _scene mode_ (the assigned _custom mode_ will automatically be recalled), enter the [custom modes page](#custom-modes-page) in [the menu](#the-menu), select the current active _custom mode_ (it will be marked with an asterisk '`*`'), and select "Unassign" in the corresponding sub-menu).
 
 Notice that this action does not delete or change the _custom mode_ at all, it just unassigns it from the current _scene mode_.
 
 ## Renaming Custom Modes ##
 
-From the [custom modes page](#Custom_Modes_Page.md) in [the menu](#The_Menu.md) you can rename any of the _custom modes_ using the following procedure:
+From the [custom modes page](#custom-modes-page) in [the menu](#the-menu) you can rename any of the _custom modes_ using the following procedure:
 
   * Select the "Rename" option in the sub-menu for any custom mode.
   * Use `UP` / `DOWN` / `LEFT` / `RIGHT` buttons to select a character.
@@ -573,7 +561,7 @@ Notice that there is always a character displayed on the left of each custom mod
 
 When a custom mode is assigned to a scene mode, you will normally expect `400plus` to load most parameters from the custom mode, but not all of them. For example, it is quite unlikely that you will want to have the menus ordered differently for each custom mode; you will probably want to be able to retain the order of the menus across custom modes.
 
-This sub-menu of the [settings page](#Settings_Page.md) at [the menu](#The_Menu.md), you can select which parameters will be loaded from a custom mode when it is assigned to a scene mode:
+This sub-menu of the [settings page](#settings-page) at [the menu](#the-menu), you can select which parameters will be loaded from a custom mode when it is assigned to a scene mode:
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
@@ -584,13 +572,9 @@ This sub-menu of the [settings page](#Settings_Page.md) at [the menu](#The_Menu.
 |Image|Image related settings: RAW/JPEG, quality, ...|
 |Custom Fn|Custom function (C.Fn) settings: mirror lock-up, long-exposure noise-reduction...|
 
-
----
-
-
 # Configuration #
 
-The [settings page](#Settings_Page.md) at [the menu](#The_Menu.md) offers some advanced setting to configure both your camera and `400plus`.
+The [settings page](#settings-page) at [the menu](#the-menu) offers some advanced setting to configure both your camera and `400plus`.
 
 ## Internationalization ##
 
@@ -607,7 +591,7 @@ Currently `400plus` supports several languages:
   * Simplified Chinese
   * Spanish
 
-You can select an specific language for the menus, using the "Language" item in the [settings page](#Settings_Page.md) at [the menu](#The_Menu.md), or just leave it as "Camera" to use the same language configured at the camera menus.
+You can select an specific language for the menus, using the "Language" item in the [settings page](#settings-page) at [the menu](#the-menu), or just leave it as "Camera" to use the same language configured at the camera menus.
 
 Our desire is to have `400plus` be supported in as many languages as possible! If you are interested in assisting in the translation of `400plus` to a different language, we would certainly welcome your efforts. Let us know by making a request via the forum!
 
@@ -633,7 +617,7 @@ Some unused buttons can be configured here to extend the camera's behavior:
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
-|Use D-Pad|When active (set to "Yes"), the buttons on the cursor pad will change their function while the user is looking through the viewfinder; see [ISO In Viewfinder](#ISO_In_Viewfinder.md) and [AutoISO In M Mode](#AutoISO_In_M_Mode.md) for more info.|
+|Use D-Pad|When active (set to "Yes"), the buttons on the cursor pad will change their function while the user is looking through the viewfinder; see [ISO In Viewfinder](#iso-in-viewfinder) and [AutoISO In M Mode](#autoiso-in-m-mode) for more info.|
 |Better DISP button|When active (set to "Yes"), the `DISP` button will change the display brightness in small increments, instead of just switch it on/off.|
 |JUMP|Assign an action to the `JUMP` button while in the main dialog.|
 |TRASH|Same as the JUMP button.|
@@ -642,7 +626,7 @@ The following actions can be assigned to the `JUMP` and `TRASH` buttons:
 
 |_**Value**_|_**Description**_|
 |:----------|:----------------|
-|Intermediate ISO|Bump ISO by 1/8 EV (see [Extended ISOs](#Extended_ISOs.md)).|
+|Intermediate ISO|Bump ISO by 1/8 EV (see [Extended ISOs](#extended-isos)).|
 |Repeat last script|Repeat last script executed.|
 |Mirror lock-up|Toggle the MLU option on / off.|
 |AEB|Press once to toggle AEB on / off; press repeatedly to roll the AEB separation from 0EV to 6EV, and then back to 0EV (off).|
@@ -655,10 +639,10 @@ Even how the menus work can be configured in `400plus`:
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
 |Warp menus|Long menus will warp around when the user moves the cursor past the last element (notice that by design, the main menu always warps, regardless of this option).|
-|Navigate to main|You can navigate to the main page in the menu (see [Navigating the menu](#Navigating_The_Menu.md)).|
+|Navigate to main|You can navigate to the main page in the menu (see [Navigating the menu](#navigating-the-menu)).|
 |Enter to main|`400plus` will directly enter the main page in the menu, instead of going to the last visited page.|
 |Autosave|`400plus` will save the current page each time you exit the menu, and go back directly to that page when you enter the menu again, even if you shut down your camera.|
 
 ## Configuring Pages ##
 
-Use the "Config. Pages" item in the [settings page](#Settings_Page.md) at [the menu](#The_Menu.md) to configure order how the pages must be displayed. Simply enter the sub-menu, and reorder the items there: the pages at the main menu follow the same other than the items in this sub-menu.
+Use the "Config. Pages" item in the [settings page](#settings-page) at [the menu](#the-menu) to configure order how the pages must be displayed. Simply enter the sub-menu, and reorder the items there: the pages at the main menu follow the same other than the items in this sub-menu.
