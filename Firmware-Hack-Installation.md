@@ -28,11 +28,13 @@ The following steps prepare a card to contain `400plus` and be recognized by the
 
 #### Windows XP ####
 
-Use [EOScard](http://pel.hu/eoscard/); you need to check both EOS\_DEVELOP and BOOTDISK, but neither CHDK nor ML. _NOTE: Latest version of EOScard does not allow to disable CHDK or ML when both EOS\_DEVELOP and BOOTDISK are active; after formatting the card, please remove all the files copied to the card by this utility._
+Use [EOScard](http://pel.hu/eoscard/). You need to check both EOS\_DEVELOP and BOOTDISK, and filesystem must be FAT (for cards smaller than 4GB) or FAT32 (for cards 4GB or larger); do not select any ML or CHDK at all.
 
 #### Windows 7 ####
 
-Try first the method described above for Windows XP. If you have problems, try right clicking the EOSCard.exe and click Compatibility tab, then check "Run this program as administrator". Some Windows 7 users reported that no method was working for them, however; in that case, install VirtualBox with a Linux LiveCD or WinXP running in it, and then use the appropriate method inside the VM (after attaching the card reader to the VM).
+Try first the method described above for Windows XP; some users report that it just works for them.
+
+If you have problems, try right clicking the EOSCard.exe and click Compatibility tab, then check "Run this program as administrator". Some Windows 7 users reported that no method was working for them, however; in that case, install VirtualBox with a Linux LiveCD or WinXP running in it, and then use the appropriate method inside the VM (after attaching the card reader to the VM).
 
 #### Mac ####
 
