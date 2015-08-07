@@ -32,9 +32,22 @@ Use [EOScard](http://pel.hu/eoscard/). You need to check both EOS\_DEVELOP and B
 
 #### Windows 7 ####
 
-Try first the method described above for Windows XP; some users report that it just works for them.
+##### EOSCard #####
 
-If you have problems, try right clicking the EOSCard.exe and click Compatibility tab, then check "Run this program as administrator". Some Windows 7 users reported that no method was working for them, however; in that case, install VirtualBox with a Linux LiveCD or WinXP running in it, and then use the appropriate method inside the VM (after attaching the card reader to the VM).
+Try first the method described above for Windows XP; some users report that it just works for them. If you have problems, try right clicking the EOSCard.exe and click Compatibility tab, then check "Run this program as administrator".
+
+##### CardTricks #####
+
+If that fails, you can also try using [CardTricks](http://chdk.wikia.com/wiki/CardTricks):
+
+1. Mark CF boot sector
+1. Click Make Bootable
+
+[[images/CardTricks.jpg]]
+
+##### Virtual Machine #####
+
+Some Windows 7 users reported that no method was working for them, however; in that case, install VirtualBox with a Linux LiveCD or WinXP running in it, and then use the appropriate method inside the VM (after attaching the card reader to the VM).
 
 #### Mac ####
 
