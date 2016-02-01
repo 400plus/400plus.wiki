@@ -1,5 +1,8 @@
+_**20150902-01**_
+  * Only internal improvements, no user-visible changes.
+
 _**20130414-06**_
-  * Updated German translation (thanks Andreas Nagel "Popcorn13"
+  * Updated German translation (thanks Andreas Nagel "Popcorn13").
 
 _**20130414-05**_
   * Added Icelandic translation (thanks Björn Guðmundsson).
