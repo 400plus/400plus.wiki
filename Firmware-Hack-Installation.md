@@ -82,7 +82,8 @@ Use this method for Linux; Mac, and Windows can also use this method, with [cygw
 ### Install `400plus` into card ###
 
   1. Download the [latest official release](https://github.com/400plus/400plus/releases), extract it, and copy the `AUTOEXEC.BIN` file to the root folder of the CF card.
-  1. Copy the `LANGUAGES.INI` file to the root folder of the CF card too, if you want support for additional languages.
+  1. Create a new `400PLUS` folder on the card's root.
+  1. If you want support for additional (non-English) languages, and copy the `LANGUAGES.INI` file to the `400PLUS` folder.
   1. Insert the CF card back into the camera... and you are done!
 
 ## Testing `400plus` ##
