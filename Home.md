@@ -7,24 +7,24 @@ _It is designed specifically for the Canon 400D/XTi and will not work with other
 ## For Users ##
 
 Some warning advice that everybody should read before doing anything else:
-  * [A Word of Warning](https://github.com/400plus/400plus/wiki/A-word-of-warning).
+  * [A Word of Warning](A-word-of-warning).
 
 Instructions on how to prepare your camera and install `400plus` in your CF cards:
-  * [Firmware Hack Installation](https://github.com/400plus/400plus/wiki/Firmware-Hack-Installation)
+  * [Firmware Hack Installation](Firmware-Hack-Installation)
 
 A guide to understand how to configure and use `400plus`:
-  * [User's Guide](https://github.com/400plus/400plus/wiki/User-guide)
+  * [User's Guide](User-guide)
 
 ## For Developers ##
 
 Some resources for people interested in development:
-  * [General info for developers](https://github.com/400plus/400plus/wiki/Developers-info)
-  * [Translators' Guide](https://github.com/400plus/400plus/wiki/Translators%27-Guide)
+  * [General info for developers](Developers-info)
+  * [Translators' Guide](Translators%27-Guide)
 
 ## Extra Info ##
 
 For those interested to know what has changed in each version:
-  * [Chronological list of changes](https://github.com/400plus/400plus/wiki/ChangeLog)
+  * [Chronological list of changes](ChangeLog)
 
 See who is responsible for this great software:
-  * [We wish to say thanks to these guys](https://github.com/400plus/400plus/wiki/Credits).
+  * [We wish to say thanks to these guys](Credits).

@@ -8,7 +8,7 @@ _It is designed specifically for the Canon 400D/XTi and will not work with other
 
 ## User Guide ##
 
-This wiki page document will serve as the user guide for `400plus`. It is assumed in this document that the user has installed `400plus` prior to reading this guide and that it is working properly. For information about installing `400plus`, please see the [Firmware Hack Installation](https://github.com/400plus/400plus/wiki/Firmware-Hack-Installation) page.
+This wiki page document will serve as the user guide for `400plus`. It is assumed in this document that the user has installed `400plus` prior to reading this guide and that it is working properly. For information about installing `400plus`, please see the [Firmware Hack Installation](Firmware-Hack-Installation) page.
 
 # The Menu #
 

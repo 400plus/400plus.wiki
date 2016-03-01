@@ -1,6 +1,6 @@
 # Introduction #
 
-This document describes the Installation procedure for `400plus ; if you need information on using the hack, please read the [User Guide](https://github.com/400plus/400plus/wiki/User-guide).
+This document describes the Installation procedure for `400plus ; if you need information on using the hack, please read the [User Guide](User-guide).
 
 # Details #
 
@@ -106,7 +106,7 @@ Power Off the camera, then press and hold the **TRASH** button. While holding th
 
 ## What's next ##
 
-Now you can read the [User Guide](https://github.com/400plus/400plus/wiki/User-guide).
+Now you can read the [User Guide](User-guide).
 
 # Sources #
   * [raingrove at CHDK's forum](http://chdk.setepontos.com/index.php/topic,3290.msg38630.html#msg38630)
