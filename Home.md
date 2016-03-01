@@ -15,14 +15,16 @@ Instructions on how to prepare your camera and install `400plus` in your CF card
 A guide to understand how to configure and use `400plus`:
   * [User's Guide](https://github.com/400plus/400plus/wiki/User-guide)
 
-For those interested to know what has changed in each version:
-  * [Chronological list of changes](https://github.com/400plus/400plus/wiki/ChangeLog)
-
-See who is responsible for this great software:
-  * [We wish to say thanks to these guys](https://github.com/400plus/400plus/wiki/Credits).
-
 ## For Developers ##
 
 Some resources for people interested in development:
   * [General info for developers](https://github.com/400plus/400plus/wiki/Developers-info)
   * [Translators' Guide](https://github.com/400plus/400plus/wiki/Translators%27-Guide)
+
+## Extra Info ##
+
+For those interested to know what has changed in each version:
+  * [Chronological list of changes](https://github.com/400plus/400plus/wiki/ChangeLog)
+
+See who is responsible for this great software:
+  * [We wish to say thanks to these guys](https://github.com/400plus/400plus/wiki/Credits).
