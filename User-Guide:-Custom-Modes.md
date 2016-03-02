@@ -10,25 +10,25 @@ For this reason, it is advised to wait for a second after moving the main dial t
 
 # Creating Custom Modes #
 
-To create a custom mode, first set your camera into one of the _creative modes_ (`P`, `Tv`, `Av`, `M`, or `A-DEP`) and configure it to your liking; now enter the [custom modes page](Users-Guide%3A-The-MenuUsers-Guide%3A-Custom-Modes-page) in [the menu](Users-Guide%3A-The-Menu), select one of the custom modes, and just press `SET` (or enter the sub-menu, and then select "Save" there). Repeat as many times as needed, and save up to 16 custom modes.
+To create a custom mode, first set your camera into one of the _creative modes_ (`P`, `Tv`, `Av`, `M`, or `A-DEP`) and configure it to your liking; now enter the [custom modes page](User-Guide%3A-The-MenuUser-Guide%3A-Custom-Modes-page) in [the menu](User-Guide%3A-The-Menu), select one of the custom modes, and just press `SET` (or enter the sub-menu, and then select "Save" there). Repeat as many times as needed, and save up to 16 custom modes.
 
 # Using Custom Modes #
 
-To create a new custom mode, set your camera to one of the _scene modes_ ("AUTO", "Portrait", "Landscape", "Macro", "Sports", "Night", or "No flash") that you want to use as a _custom mode_; now enter the [custom modes page](Users-Guide%3A-The-MenuUsers-Guide%3A-Custom-Modes-page) in [the menu](Users-Guide%3A-The-Menu), select one of the previously saved custom modes, and just press `SET` (or enter the sub-menu, and then select "Assign" there). Your _scene mode_ is now acting as a _custom mode_. Notice that you can assign any _custom mode_ to any _scene mode_, so up to 7 custom modes (from the 16 available) can be assigned at the same time.
+To create a new custom mode, set your camera to one of the _scene modes_ ("AUTO", "Portrait", "Landscape", "Macro", "Sports", "Night", or "No flash") that you want to use as a _custom mode_; now enter the [custom modes page](User-Guide%3A-The-MenuUser-Guide%3A-Custom-Modes-page) in [the menu](User-Guide%3A-The-Menu), select one of the previously saved custom modes, and just press `SET` (or enter the sub-menu, and then select "Assign" there). Your _scene mode_ is now acting as a _custom mode_. Notice that you can assign any _custom mode_ to any _scene mode_, so up to 7 custom modes (from the 16 available) can be assigned at the same time.
 
 # Changing Custom Modes #
 
-Once a mode has been assigned, you can easily update it: just set the camera to the _scene mode_ where that _custom mode_ is assigned, then change any parameter in your camera; now enter the [custom modes page](Users-Guide%3A-The-MenuUsers-Guide%3A-Custom-Modes-page) in [the menu](Users-Guide%3A-The-Menu), select the current active _custom mode_ (it will be marked with an asterisk '`*`'), and just press `SET` (or enter the sub-menu, and then select "Update").
+Once a mode has been assigned, you can easily update it: just set the camera to the _scene mode_ where that _custom mode_ is assigned, then change any parameter in your camera; now enter the [custom modes page](User-Guide%3A-The-MenuUser-Guide%3A-Custom-Modes-page) in [the menu](User-Guide%3A-The-Menu), select the current active _custom mode_ (it will be marked with an asterisk '`*`'), and just press `SET` (or enter the sub-menu, and then select "Update").
 
 # Reverting Scene Modes #
 
-To revert a _scene mode_ back to its original behavior, set the camera to that _scene mode_ (the assigned _custom mode_ will automatically be recalled), enter the [custom modes page](Users-Guide%3A-The-MenuUsers-Guide%3A-Custom-Modes-page) in [the menu](Users-Guide%3A-The-Menu), select the current active _custom mode_ (it will be marked with an asterisk '`*`'), and select "Unassign" in the corresponding sub-menu).
+To revert a _scene mode_ back to its original behavior, set the camera to that _scene mode_ (the assigned _custom mode_ will automatically be recalled), enter the [custom modes page](User-Guide%3A-The-MenuUser-Guide%3A-Custom-Modes-page) in [the menu](User-Guide%3A-The-Menu), select the current active _custom mode_ (it will be marked with an asterisk '`*`'), and select "Unassign" in the corresponding sub-menu).
 
 Notice that this action does not delete or change the _custom mode_ at all, it just unassigns it from the current _scene mode_.
 
 # Renaming Custom Modes #
 
-From the [custom modes page](Users-Guide%3A-The-MenuUsers-Guide%3A-Custom-Modes-page) in [the menu](Users-Guide%3A-The-Menu) you can rename any of the _custom modes_ using the following procedure:
+From the [custom modes page](User-Guide%3A-The-MenuUser-Guide%3A-Custom-Modes-page) in [the menu](User-Guide%3A-The-Menu) you can rename any of the _custom modes_ using the following procedure:
 
   * Select the "Rename" option in the sub-menu for any custom mode.
   * Use `UP` / `DOWN` / `LEFT` / `RIGHT` buttons to select a character.
@@ -44,7 +44,7 @@ Notice that there is always a character displayed on the left of each custom mod
 
 When a custom mode is assigned to a scene mode, you will normally expect `400plus` to load most parameters from the custom mode, but not all of them. For example, it is quite unlikely that you will want to have the menus ordered differently for each custom mode; you will probably want to be able to retain the order of the menus across custom modes.
 
-This sub-menu of the [settings page](Users-Guide%3A-The-Menu#settings-page) at [the menu](Users-Guide%3A-The-Menu), you can select which parameters will be loaded from a custom mode when it is assigned to a scene mode:
+This sub-menu of the [settings page](User-Guide%3A-The-Menu#settings-page) at [the menu](User-Guide%3A-The-Menu), you can select which parameters will be loaded from a custom mode when it is assigned to a scene mode:
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|

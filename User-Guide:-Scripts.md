@@ -1,4 +1,4 @@
-To launch a script, just select it in the [scripts page](Users-Guide%3A-The-Menu#scripts-page) at [the menu](Users-Guide%3A-The-Menu) and press `SET` (unfortunately, scripts _still_ cannot be launched using the shutter-release button). When a script starts or stops, a _beep_ will be heard; and while a script is running, the `DP` button will flash (approx. twice per second, by default). To stop a running script, press the `DP` button again; sometimes the camera may not stop immediately, so hold the `DP` button until you hear a _beep_ that signals the effective end of the script.
+To launch a script, just select it in the [scripts page](User-Guide%3A-The-Menu#scripts-page) at [the menu](User-Guide%3A-The-Menu) and press `SET` (unfortunately, scripts _still_ cannot be launched using the shutter-release button). When a script starts or stops, a _beep_ will be heard; and while a script is running, the `DP` button will flash (approx. twice per second, by default). To stop a running script, press the `DP` button again; sometimes the camera may not stop immediately, so hold the `DP` button until you hear a _beep_ that signals the effective end of the script.
 
 You can also pause a running script, by means of simply pressing the DISP button: this will put the camera into a low-power mode, and effectively stop all ongoing activity; press DISP again, to bring back the camera into life, and the script will continue normally. All scripts will check the card capacity before each shot; if the estimated number of shots available is lower than a fixed value (3), the scripts will stop executing.
 
@@ -10,7 +10,7 @@ This script performs the same task as the _standard_ AEB option from the camera,
   * The camera will take all the shots in a sequence, automatically.
   * User can specify the _direction_ of the sequence.
 
-To configure and launch the Extended AEB script, use the "Ext. AEB" sub-menu in the [scripts page](Users-Guide%3A-The-Menu#scripts-page) at [the menu](Users-Guide%3A-The-Menu):
+To configure and launch the Extended AEB script, use the "Ext. AEB" sub-menu in the [scripts page](User-Guide%3A-The-Menu#scripts-page) at [the menu](User-Guide%3A-The-Menu):
 
 |_**Parameter**_|_**Description**_|
 |:--------------|:----------------|
@@ -43,11 +43,11 @@ Notice also that exposure times as long as 32 minutes can be used in this mode.
 
 # Flash AEB #
 
-Similar to the [Extended AEB](Users-Guide%3A-Scripts#extended-aeb) script, but only the flash exposure compensation will change.
+Similar to the [Extended AEB](User-Guide%3A-Scripts#extended-aeb) script, but only the flash exposure compensation will change.
 
 # Aperture AEB #
 
-Similar to the [Extended AEB](Users-Guide%3A-Scripts#extended-aeb) script too, and also called [depth-of-field bracketing](http://en.wikipedia.org/wiki/Bracketing#Depth-of-field_bracketing); in this case, the script changes both the aperture and shutter speed at the same time, but in different directions to maintain a constant exposure.
+Similar to the [Extended AEB](User-Guide%3A-Scripts#extended-aeb) script too, and also called [depth-of-field bracketing](http://en.wikipedia.org/wiki/Bracketing#Depth-of-field_bracketing); in this case, the script changes both the aperture and shutter speed at the same time, but in different directions to maintain a constant exposure.
 
 # ISO AEB #
 
@@ -55,7 +55,7 @@ Camera will make a photograph for each ISO active. You probably want to set the 
 
 # Intervalometer #
 
-This script will fire the camera as many times as configured (or endlessly), with a configurable delay between shots; use this script to create _stop-motion_ movies, for example. To configure and launch the Intervalometer, use the "Interval" sub-menu in the [scripts page](Users-Guide%3A-The-Menu#scripts-page) at [the menu](Users-Guide%3A-The-Menu):
+This script will fire the camera as many times as configured (or endlessly), with a configurable delay between shots; use this script to create _stop-motion_ movies, for example. To configure and launch the Intervalometer, use the "Interval" sub-menu in the [scripts page](User-Guide%3A-The-Menu#scripts-page) at [the menu](User-Guide%3A-The-Menu):
 
 |_**Parameter**_|_**Description**_|
 |:--------------|:----------------|
@@ -120,7 +120,7 @@ _**Note**:_ It is quite easy to configure the script with an impossible set of p
 
 This script will fire the camera when the display-off sensor (at the rear of the camera) is triggered. Use this script to fire the camera without the need of a remote to help reduce camera shake. If the "Repeat" option is active, this script will not end after being triggered, but will repeat itself again so you can take more shots. By default, this script will wait until something (like your hand or finger) blocks the sensor and is then removed to fire the camera. However, if the "Instant" option is enabled, the script will fire the camera as soon as the sensor becomes blocked.
 
-To configure and launch the Hand Waving Script, use the "Handwave" sub-menu in the [scripts page](Users-Guide%3A-The-Menu#scripts-page) at [the menu](Users-Guide%3A-The-Menu):
+To configure and launch the Hand Waving Script, use the "Handwave" sub-menu in the [scripts page](User-Guide%3A-The-Menu#scripts-page) at [the menu](User-Guide%3A-The-Menu):
 
 |_**Parameter**_|_**Description**_|
 |:--------------|:----------------|
@@ -171,9 +171,9 @@ When the "Max. DOF (m)" entry displays "INF!", the hyperfocal distance has been 
 
 # Script Chaining #
 
-Some scripts ([Intervalometer](Users-Guide%3A-Scripts#intervalometer), [Hand Waving](Users-Guide%3A-Scripts#hand-waving), and [Self-Timer](Users-Guide%3A-Scripts#self-timer)) have an "Action" parameter, that allows the user to select another script (from ["Extended AEB"](Users-Guide%3A-Scripts#extended-aeb), ["Flash AEB"](Users-Guide%3A-Scripts#flash-aeb), ["Aperture AEB"](Users-Guide%3A-Scripts#aperture-aeb), ["ISO AEB"](Users-Guide%3A-Scripts#iso-aeb), and ["Long exposure"](Users-Guide%3A-Scripts#long-exposure)) that will be used when the _parent_ scripts decides to _shoot_.
+Some scripts ([Intervalometer](User-Guide%3A-Scripts#intervalometer), [Hand Waving](User-Guide%3A-Scripts#hand-waving), and [Self-Timer](User-Guide%3A-Scripts#self-timer)) have an "Action" parameter, that allows the user to select another script (from ["Extended AEB"](User-Guide%3A-Scripts#extended-aeb), ["Flash AEB"](User-Guide%3A-Scripts#flash-aeb), ["Aperture AEB"](User-Guide%3A-Scripts#aperture-aeb), ["ISO AEB"](User-Guide%3A-Scripts#iso-aeb), and ["Long exposure"](User-Guide%3A-Scripts#long-exposure)) that will be used when the _parent_ scripts decides to _shoot_.
 
-This allows for the easy chaining of scripts: for example, the [Intervalometer](Users-Guide%3A-Scripts#intervalometer) can be used to fire a sequence of 3 shots, using the [Extended EAEB](#extended_aeb) script, every 5 minutes.
+This allows for the easy chaining of scripts: for example, the [Intervalometer](User-Guide%3A-Scripts#intervalometer) can be used to fire a sequence of 3 shots, using the [Extended EAEB](#extended_aeb) script, every 5 minutes.
 
 # Self-Timer and Mirror Lock-Up #
 
@@ -183,7 +183,7 @@ _**Note**_: Due to technical reasons, when the self-timer is active `400plus` wi
 
 # Configuring Scripts #
 
-There are some configuration options at the "Config. Scripts" item in the [settings page](Users-Guide%3A-The-Menu#settings-page) at [the menu](Users-Guide%3A-The-Menu):
+There are some configuration options at the "Config. Scripts" item in the [settings page](User-Guide%3A-The-Menu#settings-page) at [the menu](User-Guide%3A-The-Menu):
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|

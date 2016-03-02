@@ -6,7 +6,7 @@ Safety shift is a nice feature from our camera, used to avoid under/over-exposur
 
 In `Tv` mode, the camera will lower the shutter speed set by the user, when the scene require an aperture larger than the lens can provide; and it will raise the shutter speed set by the user, when the scene requires an aperture smaller than the lens can provide. In `Av` mode, safety shift will override the aperture set by the user, when the scene requires a shutter speed out of the range provided by the camera.
 
-Safety shift is controlled with the "Safety Shift" switch in the [parameters page](Users-Guide%3A-The-Menu#parameters-page) at [the menu](Users-Guide%3A-The-Menu).
+Safety shift is controlled with the "Safety Shift" switch in the [parameters page](User-Guide%3A-The-Menu#parameters-page) at [the menu](User-Guide%3A-The-Menu).
 
 # Spot Metering Mode #
 
@@ -16,7 +16,7 @@ To enable the spot metering mode, enter the metering mode selection dialog (pres
 
 # Custom White Balance #
 
-The custom white balance option uses the color temperature configured in the "Color Temp. (K)" item from the [parameters page](Users-Guide%3A-The-Menu#parameters-page) at [the menu](Users-Guide%3A-The-Menu) (notice also that changing that value in the menu also sets the white balance to custom, automatically).
+The custom white balance option uses the color temperature configured in the "Color Temp. (K)" item from the [parameters page](User-Guide%3A-The-Menu#parameters-page) at [the menu](User-Guide%3A-The-Menu) (notice also that changing that value in the menu also sets the white balance to custom, automatically).
 
 To enable the custom white balance, enter the white balance selection dialog (press the `WB` button from the main dialog) and then press `DP`; enter that dialog again, and select any other white balance, to disable the custom white balance.
 
@@ -34,7 +34,7 @@ To use the additional AF-Pattern selections during shooting, press the `ZOOM IN`
 
 # Extended Exposure Compensation #
 
-On the [parameters page](Users-Guide%3A-The-Menu#parameters-page) at [the menu](Users-Guide%3A-The-Menu), `400plus` allows to override the default ±2EV limit up to ±6EV on the following parameters:
+On the [parameters page](User-Guide%3A-The-Menu#parameters-page) at [the menu](User-Guide%3A-The-Menu), `400plus` allows to override the default ±2EV limit up to ±6EV on the following parameters:
 
 |_**Item**_|_**Parameter**_|
 |:---------|:--------------|
@@ -44,17 +44,17 @@ On the [parameters page](Users-Guide%3A-The-Menu#parameters-page) at [the menu](
 
 # Flash Configuration #
 
-Flash can be completely disabled, and it will not fire even if has been raised, using the "Flash" > "Disable flash" option in the [parameters page](Users-Guide%3A-The-Menu#parameters-page) at [the menu](Users-Guide%3A-The-Menu).
+Flash can be completely disabled, and it will not fire even if has been raised, using the "Flash" > "Disable flash" option in the [parameters page](User-Guide%3A-The-Menu#parameters-page) at [the menu](User-Guide%3A-The-Menu).
 
 # Extended ISOs #
 
 Extended (or intermediate) ISOs allow for finer-grained (1/8 EV) control of the ISO parameter for the creative modes.
 
-Extended ISOs are available at the "ISO" item in the [parameters page](Users-Guide%3A-The-Menu#parameters-page) at [the menu](Users-Guide%3A-The-Menu); you can also use extended ISOs with the `TRASH` or `JUMP` buttons, if configured (see [configuring buttons](Users-Guide%3A-Configuration#configuring-buttons)).
+Extended ISOs are available at the "ISO" item in the [parameters page](User-Guide%3A-The-Menu#parameters-page) at [the menu](User-Guide%3A-The-Menu); you can also use extended ISOs with the `TRASH` or `JUMP` buttons, if configured (see [configuring buttons](User-Guide%3A-Configuration#configuring-buttons)).
 
 ## Configuring Extended ISOs ##
 
-The "Digital ISO step" entry in the [settings page](Users-Guide%3A-The-Menu#settings-page) at [the menu](Users-Guide%3A-The-Menu) controls the size of the step ("1/8 EV", "1/4 EV", or "1/2 EV") used by `400plus` for extended ISOs.
+The "Digital ISO step" entry in the [settings page](User-Guide%3A-The-Menu#settings-page) at [the menu](User-Guide%3A-The-Menu) controls the size of the step ("1/8 EV", "1/4 EV", or "1/2 EV") used by `400plus` for extended ISOs.
 
 ## Some notes about extended ISOs ##
 
@@ -68,7 +68,7 @@ The "Digital ISO step" entry in the [settings page](Users-Guide%3A-The-Menu#sett
 
 `400plus` has support for AutoISO in creative modes, using our own algorithms. It works by reading the measurements that the camera makes, when you half-press the shutter button, and changing the ISO value accordingly. The behavior of AutoISO is different for each creative mode, but the idea is roughly the same: use the lowest possible ISO to maintain a suitable speed or aperture.
 
-To enable AutoISO, enter the ISO selection dialog (press the `ISO` button from the main dialog) and then press `DP`; enter that dialog again, and select any other ISO value, to disable AutoISO. Alternatively, AutoISO can be configured in the "AutoISO" sub-menu in the [parameters page](Users-Guide%3A-The-Menu#parameters-page) at [the menu](Users-Guide%3A-The-Menu):
+To enable AutoISO, enter the ISO selection dialog (press the `ISO` button from the main dialog) and then press `DP`; enter that dialog again, and select any other ISO value, to disable AutoISO. Alternatively, AutoISO can be configured in the "AutoISO" sub-menu in the [parameters page](User-Guide%3A-The-Menu#parameters-page) at [the menu](User-Guide%3A-The-Menu):
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
@@ -153,7 +153,7 @@ Once Quick Exposure has set an exposure time and an aperture, you are free to ch
 
 ## Configuring Quick Exposure ##
 
-There are some configuration options at the "Config. Quick Exposure" item in the [settings page](Users-Guide%3A-The-Menu#settings-page) at [the menu](Users-Guide%3A-The-Menu):
+There are some configuration options at the "Config. Quick Exposure" item in the [settings page](User-Guide%3A-The-Menu#settings-page) at [the menu](User-Guide%3A-The-Menu):
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
@@ -184,7 +184,7 @@ While in one of the scene modes, use the `AV` button to toggle between the follo
 
 # IR Settings #
 
-There are also some settings related to an infrared remote controller in the [parameters page](Users-Guide%3A-The-Menu#parameters-page) at [the menu](Users-Guide%3A-The-Menu):
+There are also some settings related to an infrared remote controller in the [parameters page](User-Guide%3A-The-Menu#parameters-page) at [the menu](User-Guide%3A-The-Menu):
 
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
@@ -194,7 +194,7 @@ _**Note:**_ Due to a technical limitation, the camera cannot lock the mirror up 
 
 # Other Shortcuts #
 
-For your convenience, the [parameters page](Users-Guide%3A-The-Menu#parameters-page) at [the menu](Users-Guide%3A-The-Menu) also provides several shortcuts to some commonly-used, but hard to reach, custom functions:
+For your convenience, the [parameters page](User-Guide%3A-The-Menu#parameters-page) at [the menu](User-Guide%3A-The-Menu) also provides several shortcuts to some commonly-used, but hard to reach, custom functions:
 
 |_**Item**_|_**C.Fn**_|
 |:---------|:---------|
@@ -202,7 +202,7 @@ For your convenience, the [parameters page](Users-Guide%3A-The-Menu#parameters-p
 |AF Flash|05|
 |Flash 2curt|09|
 
-While the camera is displaying the main dialog, `400plus` can assign special actions to the (otherwise unused) `JUMP` and `TRASH` buttons; please, see [the button configuration](Users-Guide%3A-Configuration#configuring-buttons) section for more information.
+While the camera is displaying the main dialog, `400plus` can assign special actions to the (otherwise unused) `JUMP` and `TRASH` buttons; please, see [the button configuration](User-Guide%3A-Configuration#configuring-buttons) section for more information.
 
 # Standard Initialization #
 
