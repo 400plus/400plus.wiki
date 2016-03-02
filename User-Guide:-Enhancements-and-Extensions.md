@@ -192,17 +192,81 @@ There are also some settings related to an infrared remote controller in the [pa
 
 _**Note:**_ Due to a technical limitation, the camera cannot lock the mirror up while using an infrared remote controller; thus `400plus` will disable the MLU custom function when an IR remote is active.
 
-# Other Shortcuts #
+# Shortcuts #
 
-For your convenience, the [parameters page](User-Guide%3A-The-Menu#parameters-page) at [the menu](User-Guide%3A-The-Menu) also provides several shortcuts to some commonly-used, but hard to reach, custom functions:
+While the camera is displaying the main dialog, `400plus` can assign special actions to the (otherwise unused) `JUMP` and `TRASH` buttons.
 
-|_**Item**_|_**C.Fn**_|
-|:---------|:---------|
-|Mirror Lockup|07|
-|AF Flash|05|
-|Flash 2curt|09|
+## Assigning Shortcuts ##
 
-While the camera is displaying the main dialog, `400plus` can assign special actions to the (otherwise unused) `JUMP` and `TRASH` buttons; please, see [the button configuration](User-Guide%3A-Configuration#configuring-buttons) section for more information.
+Use the [the button configuration](User-Guide%3A-Configuration#configuring-buttons) menu to assign a shortcut `JUMP` and `TRASH`; the following shortcuts are available:
+
+* Repeat last script
+* Better DISP button
+* Intermediate ISO
+* Mirror lock-up
+* Flash on/off
+* AEB
+
+## Using Shortcuts ##
+
+The "Repeat last script" shortcut just executes again the last script that was executed before; the other shortcuts behave a bit different:
+
+* The button assigned to the shortcut must be held down for the shortcut to be active; as soon as the user releases the assigned button, the shortcut finishes, and the camera behaves normally.
+* Use the `LEFT`, `RIGTH`, `UP`, `DOWN`, `SET` buttons to operate the shortcut (each shortcut gives a different meaning to each button, see below for a detailed explanation).
+* In the main display, instead of the number of remaining shots in the card, `400plus` will show the name of the active shortcut; and instead of the `ISO` value, `400plus` will display some info about the active shortcut (see below for details).
+
+## Better DISP button ##
+
+Use this shortcut to quickly change the display's brightness. The "DISPL" text is shown instead of the number of remaining shots available; and the current display level (from 1 to 7) is shown instead of the `ISO` value. Use the following buttons to operate this shortcut:
+
+* `LEFT`: Reduce brightness.
+* `RIGHT`: Increase brightness.
+* `UP`: Increase brightness to the maximum.
+* `DOWN`: Decrease brightness to the minimum.
+
+## Intermediate ISO ##
+
+Use this shortcut to quickly change the `ISO` value, including intermediate values. The "ISO" text is shown instead of the number of remaining shots available. Use the following buttons to operate this shortcut:
+
+* `LEFT`: Decrease `ISO` one step.
+* `RIGHT`: Increase `ISO` one step.
+* `UP`: Increase `ISO` to the next native value.
+* `DOWN`: Decrease `ISO` to the next native value.
+* `SET`: Toggle AutoISO.
+
+## Mirror lock-up ##
+
+Use this shortcut to quickly configure the mirror lock-up feature. The "MLU" text is shown instead of the number of remaining shots available; and the current status of the feature ("On" / "Off") is shown instead of the `ISO` level. Use the following buttons to operate this shortcut:
+
+* `UP`: Enable mirror lock-up.
+* `DOWN`: Disable mirror lock-up.
+
+## Flash on/off ##
+
+Use this shortcut to quickly configure the flash in your camera. The "FLASH" text is shown instead of the number of remaining shots available; and the current status of the feature ("On" / "Off") plus the synchronized curtain ("1" / "2") is shown instead of the `ISO` level. Use the following buttons to operate this shortcut:
+
+* `LEFT`: Disable second curtain synchronization.
+* `RIGHT`: Enable second curtain synchronization.
+* `UP`: Enable flash.
+* `DOWN`: Disable flash.
+
+## AEB ##
+
+Use this shortcut to quickly configure the AEB feature from your camera. The "AEB" text is shown instead of the number of remaining shots available; and the current separation (in full stops, plus "+" for 1/3 stop, "*" for 1/2 stop, and "++" for 2/3 stop) is shown instead of the `ISO` level. Use the following buttons to operate this shortcut:
+
+* `LEFT`: Decrease the AEB one step.
+* `RIGHT`: Increase AEB one step.
+* `UP`: Increase AEB to the next full stop.
+* `DOWN`: Decrease AEB to the next full stop.
+* `SET`: Toggle AEB.
+
+## The DISP button ##
+
+When the "Better DISP button" is active (set to "Yes") in the [settings page](User-Guide%3A-The-Menu#settings-page) at [the menu](User-Guide%3A-The-Menu), the `DISP` button can also act as a shortcut, but with some differences:
+
+* Only the "Better DISP button" shortcut is available.
+* The `DISP` button must not be held down, just pressed and released once.
+* After adjusting the desired display brightness, press `SET` to exit the shortcut.
 
 # Standard Initialization #
 

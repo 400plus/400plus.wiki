@@ -42,19 +42,9 @@ Some unused buttons can be configured here to extend the camera's behavior:
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
 |Use D-Pad|When active (set to "Yes"), the buttons on the cursor pad will change their function while the user is looking through the viewfinder; see [ISO In Viewfinder](User-Guide%3A-Enhancements-and-Extensions#iso-in-viewfinder) and [AutoISO In M Mode](User-Guide%3A-Enhancements-and-Extensions#autoiso-in-m-mode) for more info.|
-|Better DISP button|When active (set to "Yes"), the `DISP` button will change the display brightness in small increments, instead of just switch it on/off.|
-|JUMP|Assign an action to the `JUMP` button while in the main dialog.|
-|TRASH|Same as the JUMP button.|
-
-The following actions can be assigned to the `JUMP` and `TRASH` buttons:
-
-|_**Value**_|_**Description**_|
-|:----------|:----------------|
-|Intermediate ISO|Bump ISO by 1/8 EV (see [Extended ISOs](User-Guide%3A-Enhancements-and-Extensions#extended-isos)).|
-|Repeat last script|Repeat last script executed.|
-|Mirror lock-up|Toggle the MLU option on / off.|
-|AEB|Press once to toggle AEB on / off; press repeatedly to roll the AEB separation from 0EV to 6EV, and then back to 0EV (off).|
-|Flash on/off|Toggle the flash on and off (even if it has been raised).|
+|Better DISP button|When active (set to "Yes"), the `DISP`button will act as a shortcut; see [shortcuts](User-Guide%3A-Enhancements-and-Extensions#shortcuts) for more info.|
+|JUMP|Assign a shortcut to the `JUMP` button; see [shortcuts](User-Guide%3A-Enhancements-and-Extensions#shortcuts) for more info.|
+|TRASH|Assign a shortcut to the `JUMP` button; see [shortcuts](User-Guide%3A-Enhancements-and-Extensions#shortcuts) for more info.|
 
 # Configuring Menus #
 
