@@ -65,16 +65,16 @@ Some advanced settings about your camera and `400plus`; please, see [Configurati
 |_**Item**_|_**Description**_|
 |:---------|:----------------|
 |Language|[Internationalization](User-Guide%3A-Configuration#internationalization)|
-|Digital ISO step|[Configuring Extended ISOs](User-Guide%3A-Configuration#configuring-extended-isos)|
+|Digital ISO step|[Configuring Extended ISOs](User-Guide%3A-Enhancements-and-Extensions#configuring-extended-isos)|
 |Persist AEB|[Persisting AEB](User-Guide%3A-Configuration#persisting-aeb)|
 |Restore config.|[Restore Configuration](User-Guide%3A-Configuration#restore-configuration)|
-|Config. Scripts|[Configuring Scripts](User-Guide%3A-Configuration#configuring-scripts)|
+|Config. Scripts|[Configuring Scripts](User-Guide%3A-Scripts#configuring-scripts)|
 |Config. Buttons|[Configuring Buttons](User-Guide%3A-Configuration#configuring-buttons)|
-|Config. Custom modes|[Configuring Custom Modes](User-Guide%3A-Configuration#configuring-custom-modes)|
-|Config. Quick exposure|[Configuring Quick Exposure](User-Guide%3A-Configuration#configuring-quick-exposure)|
+|Config. Custom modes|[Configuring Custom Modes](User-Guide%3A-Custom-Modes#configuring-custom-modes)|
+|Config. Quick exposure|[Configuring Quick Exposure](User-Guide%3A-Enhancements-and-Extensions#configuring-quick-exposure)|
 |Config. Menus|[Configuring Menus](User-Guide%3A-Configuration#configuring-menus)|
 |Config. Pages|[Configuring Pages](User-Guide%3A-Configuration#configuring-pages)|
-|Developers menu|[Developers Page](User-Guide%3A-Configuration#developers-page)|
+|Developers menu|[Developers Page](User-Guide%3A-The-Menu#developers-page)|
 
 ## Custom Modes Page ##
 
