@@ -198,7 +198,7 @@ While the camera is displaying the main dialog, `400plus` can assign special act
 
 ## Assigning Shortcuts ##
 
-Use the [the button configuration](User-Guide%3A-Configuration#configuring-buttons) menu to assign a shortcut `JUMP` and `TRASH`; the following shortcuts are available:
+Use the [the button configuration menu](User-Guide%3A-Configuration#configuring-buttons) to assign a shortcut to the `JUMP` and `TRASH` buttons; the following shortcuts are available:
 
 * Repeat last script
 * Better DISP button
@@ -212,7 +212,7 @@ Use the [the button configuration](User-Guide%3A-Configuration#configuring-butto
 The "Repeat last script" shortcut just executes again the last script that was executed before; the other shortcuts behave a bit different:
 
 * The button assigned to the shortcut must be held down for the shortcut to be active; as soon as the user releases the assigned button, the shortcut finishes, and the camera behaves normally.
-* Use the `LEFT`, `RIGTH`, `UP`, `DOWN`, `SET` buttons to operate the shortcut (each shortcut gives a different meaning to each button, see below for a detailed explanation).
+* Use the `LEFT`, `RIGTH`, `UP`, `DOWN`, and `SET` buttons to operate the shortcut (each shortcut gives a different meaning to each button, see below for a detailed explanation).
 * In the main display, instead of the number of remaining shots in the card, `400plus` will show the name of the active shortcut; and instead of the `ISO` value, `400plus` will display some info about the active shortcut (see below for details).
 
 ## Better DISP button ##
@@ -243,7 +243,7 @@ Use this shortcut to quickly configure the mirror lock-up feature. The "MLU" tex
 
 ## Flash on/off ##
 
-Use this shortcut to quickly configure the flash in your camera. The "FLASH" text is shown instead of the number of remaining shots available; and the current status of the feature ("On" / "Off") plus the synchronized curtain ("1" / "2") is shown instead of the `ISO` level. Use the following buttons to operate this shortcut:
+Use this shortcut to quickly configure the flash in your camera. The "FLASH" text is shown instead of the number of remaining shots available; and the current status of the flash ("On" / "Off"), plus the synchronized curtain ("1" / "2"), is shown instead of the `ISO` level. Use the following buttons to operate this shortcut:
 
 * `LEFT`: Disable second curtain synchronization.
 * `RIGHT`: Enable second curtain synchronization.
