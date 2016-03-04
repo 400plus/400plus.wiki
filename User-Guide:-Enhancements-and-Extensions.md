@@ -137,17 +137,17 @@ While in `M` mode, `400plus` allows you to 'fix' the exposure to a certain value
 
 For example, suppose you set the camera to 1/100s and f/4.0 and then activate this feature. Now, if you change the exposure time to 1/50s, the aperture will jump to f/5.6; and if you change the aperture to f/2.8, the shutter speed will jump to 1/200s.
 
-To use this feature, the "Use D-Pad" option must be active (set to "Yes"); then, look through the viewfinder and hold down the `SET` button. Now you can use the front wheel to change both the exposure time and the aperture at the same time, while the exposure is maintained.
+To use this feature, the "Use D-Pad" option must be active (set to "Yes"); then, look through the viewfinder and hold down the `SET` button. Now you can use the front wheel to change both the exposure time and the aperture at the same time, while the exposure is maintained fixed.
 
 # Quick exposure for `M` mode #
 
 The Quick Exposure for `M` mode is intended to help you to find a 'good enough' exposure while in `M` mode; this feature is just like giving a quick peek into `P` mode.
 
-To use this feature, the "Use D-Pad" option must be active (set to "Yes"); then, look through the viewfinder and press the `DOWN` button. Notice how the exposure and aperture change, and how the exposure indicator (both in the main display and the viewfinder) shows now a value of 0 EV.
+To use this feature, the "Use D-Pad" option must be active (set to "Yes"); then, look through the viewfinder and hold down the `DOWN` button. Notice how the exposure and aperture change, and how the exposure indicator (both in the main display and the viewfinder) shows now a value of 0 EV.
 
 For technical reasons, the camera must be `measuring` for Quick Exposure to work; just ensure that the viewfinder is active (half-press the shutter button otherwise) previous to using this feature.
 
-Once Quick Exposure has set an exposure time and an aperture, you are free to change those parameters to meet your needs.
+Once Quick Exposure has set an exposure time and an aperture, you can release the `DOWN` button, and take a photograph or adjust those parameters to meet your needs.
 
 ## Configuring Quick Exposure ##
 
