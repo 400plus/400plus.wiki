@@ -32,7 +32,7 @@ From the [custom modes page](User-Guide%3A-The-Menu#custom-modes-page) in [the m
 
   * Select the "Rename" option in the sub-menu for any custom mode.
   * Use `UP` / `DOWN` / `LEFT` / `RIGHT` buttons to select a character.
-  * Use the `MENU` button to toggle between lowercase characters + numbers and uppercase characters + symbols.
+  * Use the `DISP` button to toggle between lowercase characters + numbers and uppercase characters + symbols.
   * Use the `JUMP` button to change the case of the selected value on the name (bottom line).
   * Use the `SET` button to copy the selected character to the name, and advance the cursor to the next position.
   * Use the front (main) dial or the `ZOOM IN` / `ZOOM OUT` buttons to move the cursor within the name (bottom line).
