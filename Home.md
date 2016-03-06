@@ -13,7 +13,7 @@ Instructions on how to prepare your camera and install `400plus` in your CF card
   * [Firmware Hack Installation](Firmware-Hack-Installation)
 
 A guide to understand how to configure and use `400plus`:
-  * [User's Guide](User-guide)
+  * [User's Guide](User-Guide%3A-Introduction)
 
 ## For Developers ##
 

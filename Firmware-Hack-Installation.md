@@ -106,7 +106,7 @@ Power Off the camera, then press and hold the **TRASH** button. While holding th
 
 ## What's next ##
 
-Now you can read the [User Guide](User-guide).
+Now you can read the [User Guide](User-Guide%3A-Introduction).
 
 # Sources #
   * [raingrove at CHDK's forum](http://chdk.setepontos.com/index.php/topic,3290.msg38630.html#msg38630)
