@@ -1,6 +1,6 @@
 # Introduction #
 
-This document describes the Installation procedure for `400plus ; if you need information on using the hack, please read the [User Guide](User-guide).
+This document describes the Installation procedure for `400plus ; if you need information on using the hack, please read the [User Guide](User-Guide%3A-Introduction).
 
 # Details #
 
