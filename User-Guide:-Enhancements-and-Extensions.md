@@ -250,7 +250,7 @@ Use this shortcut to quickly configure the flash in your camera. The "FLASH" tex
 
 ## AEB ##
 
-Use this shortcut to quickly configure the AEB feature from your camera. The "AEB" text is shown instead of the number of remaining shots available; and the current separation (in full stops, plus "+" for 1/3 stop, "*" for 1/2 stop, and "++" for 2/3 stop) is shown instead of the `ISO` level. Use the following buttons to operate this shortcut:
+Use this shortcut to quickly configure the AEB feature from your camera. The "AEB" text is shown instead of the number of remaining shots available; and the current separation is shown instead of the AEB symbol. Use the following buttons to operate this shortcut:
 
 * `LEFT`: Decrease the AEB one step.
 * `RIGHT`: Increase AEB one step.
