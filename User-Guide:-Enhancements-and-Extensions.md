@@ -236,17 +236,18 @@ Use this shortcut to quickly change the `ISO` value, including intermediate valu
 
 Use this shortcut to quickly configure the mirror lock-up feature. The "MLU" text is shown instead of the number of remaining shots available; and the current status of the feature ("On" / "Off") is shown instead of the `ISO` level. Use the following buttons to operate this shortcut:
 
-* `UP`: Enable mirror lock-up.
-* `DOWN`: Disable mirror lock-up.
+* `SET`: Toggle mirror lock-up on / off.
 
 ## Flash on/off ##
 
-Use this shortcut to quickly configure the flash in your camera. The "FLASH" text is shown instead of the number of remaining shots available; and the current status of the flash ("On" / "Off"), plus the synchronized curtain ("1" / "2"), is shown instead of the `ISO` level. Use the following buttons to operate this shortcut:
+Use this shortcut to quickly configure the flash in your camera. The "FLASH" text is shown instead of the number of remaining shots available; and the current status of the flash plus the synchronized curtain ("On" / "Off" / "2nd") is shown instead of the `ISO` level. Use the following buttons to operate this shortcut:
 
-* `LEFT`: Disable second curtain synchronization.
-* `RIGHT`: Enable second curtain synchronization.
-* `UP`: Enable flash.
-* `DOWN`: Disable flash.
+* `LEFT`: Decrease flash exposure compensation one step.
+* `RIGHT`: Increase flash exposure compensation one step.
+* `UP`: Increase flash exposure compensation to the next full stop.
+* `DOWN`: Decrease flash exposure compensation to the next full stop.
+* `SET`: Toggle flash on / off.
+* `AV`: Toggle 2nd curtain on / off (when flash is on).
 
 ## AEB ##
 
@@ -256,7 +257,7 @@ Use this shortcut to quickly configure the AEB feature from your camera. The "AE
 * `RIGHT`: Increase AEB one step.
 * `UP`: Increase AEB to the next full stop.
 * `DOWN`: Decrease AEB to the next full stop.
-* `SET`: Toggle AEB.
+* `SET`: Toggle AEB on / off.
 
 ## The DISP button ##
 
