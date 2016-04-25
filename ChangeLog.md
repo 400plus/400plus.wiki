@@ -1,3 +1,6 @@
+_**20160404-02**_
+  * Fixed English as a language.
+
 _**20160404-01**_
   * Fixed Polish translation.
   * 400plus now stores all files (except AUTOEXEC.BIN) in a folder called 400PLUS; you may create such folder and move the files yourself, or 400plus will do it automatically for you.
