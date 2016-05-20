@@ -30,7 +30,9 @@ The following steps prepare a card to contain `400plus` and be recognized by the
 
 Use [EOScard](http://pel.hu/eoscard/). You need to check both EOS\_DEVELOP and BOOTDISK, and filesystem must be FAT (for cards smaller than 4GB) or FAT32 (for cards 4GB or larger); do not select any ML or CHDK at all.
 
-#### Windows 7 ####
+Sometimes, [EOScard](http://pel.hu/eoscard/) will try to download and install some files from [Magic Lantern](http://magiclantern.fm/), and leave the card unprepared if that fails; in this case, try to copy the files for `400plus` to the card first (see "Install `400plus` into card below"), and then make it bootable using this procedure.
+
+#### Windows 7 / 8 / 10 ####
 
 ##### EOSCard #####
 
