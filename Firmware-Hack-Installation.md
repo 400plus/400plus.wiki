@@ -71,21 +71,21 @@ Use this method for Linux; Mac, and Windows can also use this method, with [cygw
 * FAT12 / FAT16 (CF cards up to 2GB) (replace sdX1 with the name of the device corresponding to the first partition of your CF device):
 ```
   dev=/dev/sdX1
-  echo EOS_DEVELOP | dd of="$dev" bs=1 seek=43 count=11
-  echo BOOTDISK | dd of="$dev" bs=1 seek=64 count=8
+  echo EOS_DEVELOP | sudo dd of="$dev" bs=1 seek=43 count=11
+  echo BOOTDISK | sudo dd of="$dev" bs=1 seek=64 count=8
 ```
 * FAT32 (CF cards 4GB or larger) (replace sdX1 with the name of the device corresponding to the first partition of your CF device):
 ```
   dev=/dev/sdX1
-  echo EOS_DEVELOP | dd of="$dev" bs=1 seek=71 count=11
-  echo BOOTDISK | dd of="$dev" bs=1 seek=92 count=8
+  echo EOS_DEVELOP | sudo dd of="$dev" bs=1 seek=71 count=11
+  echo BOOTDISK | sudo dd of="$dev" bs=1 seek=92 count=8
 ```
 
 ### Install `400plus` into card ###
 
   1. Download the [latest official release](https://github.com/400plus/400plus/releases), extract it, and copy the `AUTOEXEC.BIN` file to the root folder of the CF card.
   1. Create a new `400PLUS` folder on the card's root.
-  1. If you want support for additional (non-English) languages, and copy the `LANGUAGES.INI` file to the `400PLUS` folder.
+  1. If you want support for additional (non-English) languages, also copy the `LANGUAGES.INI` file to the `400PLUS` folder.
   1. Insert the CF card back into the camera... and you are done!
 
 ## Testing `400plus` ##
