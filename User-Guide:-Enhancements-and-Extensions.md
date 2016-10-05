@@ -137,7 +137,7 @@ While in `M` mode, `400plus` allows you to 'fix' the exposure to a certain value
 
 For example, suppose you set the camera to 1/100s and f/4.0 and then activate this feature. Now, if you change the exposure time to 1/50s, the aperture will jump to f/5.6; and if you change the aperture to f/2.8, the shutter speed will jump to 1/200s.
 
-To use this feature, the "Use D-Pad" option must be active (set to "Yes"); then, look through the viewfinder and hold down the `SET` button. Now you can use the front wheel to change both the exposure time and the aperture at the same time, while the exposure is maintained fixed.
+To use this feature, the "Use D-Pad" option must be active (set to "Yes"); then, look through the viewfinder and press the `SET` button. Now you can use the front wheel to change both the exposure time and the aperture at the same time, while the exposure is maintained fixed. Press the `SET` button again to disable this feature, just wait until the camera stops measuring the scene (speed and aperture will disappear from the viewfinder).
 
 # Quick exposure for `M` mode #
 
