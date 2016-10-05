@@ -1,3 +1,11 @@
+_**20160404-04**_
+  * Fix for fixed exposure.
+  * Fix for long exposure calculator.
+  * Fix for shortcuts for some custom functions.
+
+_**20160404-03**_
+  * Updated French translation (thanks ffvpor).
+
 _**20160404-02**_
   * Fixed English as a language.
 
