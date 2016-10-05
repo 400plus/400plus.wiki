@@ -194,6 +194,8 @@ _**Note:**_ Due to a technical limitation, the camera cannot lock the mirror up 
 
 While the camera is displaying the main dialog, `400plus` can assign special actions to the (otherwise unused) `JUMP` and `TRASH` buttons.
 
+_**Note:**_ Due to a technical limitation, shortcuts are disabled when custom function C.Fn 01 is set to "4:Cross keys: AF frame selec.".
+
 ## Assigning Shortcuts ##
 
 Use the [the button configuration menu](User-Guide%3A-Configuration#configuring-buttons) to assign a shortcut to the `JUMP` and `TRASH` buttons; the following shortcuts are available:
