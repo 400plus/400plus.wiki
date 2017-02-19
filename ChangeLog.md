@@ -1,3 +1,6 @@
+_**20160404-05**_
+  * Fix for a bug that will lock the camera when downloading files using a USB wire.
+
 _**20160404-04**_
   * Fix for fixed exposure.
   * Fix for long exposure calculator.
