@@ -1,3 +1,6 @@
+_**20160404-06**_
+  * Added Srpski translation (thanks to Dejan Manojlovic)
+
 _**20160404-05**_
   * Fix for a bug that will lock the camera when downloading files using a USB wire.
 
