@@ -1,3 +1,6 @@
+_**20160404-07**_
+  * Fix Tv limit in AutoISO menu
+
 _**20160404-06**_
   * Added Srpski translation (thanks to Dejan Manojlovic)
 
