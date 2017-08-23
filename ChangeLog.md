@@ -1,8 +1,11 @@
+_**20160404-08**_
+  * Updated Galician translation (thanks to Rubén Castiñeiras Lorenzo).
+
 _**20160404-07**_
-  * Fix Tv limit in AutoISO menu
+  * Fix Tv limit in AutoISO menu.
 
 _**20160404-06**_
-  * Added Srpski translation (thanks to Dejan Manojlovic)
+  * Added Srpski translation (thanks to Dejan Manojlovic).
 
 _**20160404-05**_
   * Fix for a bug that will lock the camera when downloading files using a USB wire.
