@@ -1,3 +1,6 @@
+_**20160404-09**_
+  * Fixed long exposure calculator.
+
 _**20160404-08**_
   * Updated Galician translation (thanks to Rubén Castiñeiras Lorenzo).
 
